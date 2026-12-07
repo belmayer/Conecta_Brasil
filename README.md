@@ -24,6 +24,9 @@ python3 experimentos.py
 
 # 4. Rodar os testes automatizados
 python3 -m unittest -v test_main
+
+# 5. Rodar os casos de teste do professor (gera resultados_testes/)
+python3 rodar_testes.py
 ```
 
 ## Entrada (`rede.txt`)
@@ -53,8 +56,11 @@ Se a rede não puder ser totalmente interligada, o programa informa **PROJETO IN
 | `gerar_dados.py` | gera os cenários A, B, C e a rede desconectada |
 | `experimentos.py` | mede tempo, memória e métricas de cada cenário |
 | `test_main.py` | 36 testes automatizados (`unittest`) |
+| `rodar_testes.py` | roda todos os casos de teste do professor e guarda o resultado de cada um |
+| `testes_professor/` | casos de teste do repositório do professor (q2_conecta) |
+| `resultados_testes/` | resultado, histórico e resumo de cada caso de teste |
 | `rede.txt` | exemplo do enunciado (7 municípios, 11 conexões) |
-| `relatorio/` | relatório técnico (PDF e o HTML de origem) |
+| `Relatório Técnico - Operação Conecta Brasil.pdf` | relatório técnico |
 | `resultados_experimentos.txt` | resultados gerados pelos experimentos |
 
 ## Exemplo de saída

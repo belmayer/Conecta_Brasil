@@ -1,0 +1,18 @@
+=== CONECTA BRASIL ===
+
+Municípios analisados: 1
+Conexões disponíveis: 0
+
+Conexões selecionadas:
+
+
+------------------------------
+
+Total de conexões: 0
+Custo total: 0
+
+Custo de todas as conexões: 0
+Economia obtida: 0
+Economia percentual: 0,00%
+
+Situação: REDE COMPLETAMENTE CONECTADA

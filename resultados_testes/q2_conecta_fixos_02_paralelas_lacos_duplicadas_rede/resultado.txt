@@ -1,0 +1,21 @@
+=== CONECTA BRASIL ===
+
+Municípios analisados: 4
+Conexões disponíveis: 9
+
+Conexões selecionadas:
+
+2 - 3 | Custo: 2
+1 - 2 | Custo: 3
+3 - 4 | Custo: 4
+
+------------------------------
+
+Total de conexões: 3
+Custo total: 9
+
+Custo de todas as conexões: 144
+Economia obtida: 135
+Economia percentual: 93,75%
+
+Situação: REDE COMPLETAMENTE CONECTADA

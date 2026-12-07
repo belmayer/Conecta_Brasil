@@ -1,0 +1,10 @@
+RESUMO DOS TESTES
+
+Arquivo                                                     Municípios  Conexões  Selecionadas  Custo total  Situação             Tempo (s)
+q2_conecta/fixos/01_basico_agm_unica/rede.txt               4           5         3             6            CONECTADA            0,0005   
+q2_conecta/fixos/02_paralelas_lacos_duplicadas/rede.txt     4           9         3             9            CONECTADA            0,0004   
+q2_conecta/fixos/03_multiplas_agms_empate/rede.txt          4           6         3             3            CONECTADA            0,0004   
+q2_conecta/fixos/04_desconectada_com_isolado/rede.txt       6           5         3             4            INVIÁVEL (3 grupos)  0,0005   
+q2_conecta/fixos/05_um_municipio_sem_conexoes/rede.txt      1           0         0             0            CONECTADA            0,0004   
+q2_conecta/fixos/06_ciclo_barato_nao_pode_enganar/rede.txt  5           7         4             22           CONECTADA            0,0003   
+q2_conecta/grandes/grande_10k_50k/rede.txt                  10000       50000     9999          933793857    CONECTADA            0,1041   
